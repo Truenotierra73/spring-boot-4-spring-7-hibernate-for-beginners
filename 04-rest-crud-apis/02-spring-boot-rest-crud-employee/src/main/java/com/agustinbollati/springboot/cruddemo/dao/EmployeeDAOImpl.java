@@ -18,11 +18,28 @@ public class EmployeeDAOImpl implements EmployeeDAO {
 	}
 
 	@Override
+	public Employee findById(int id) {
+		return this.entityManager.find(Employee.class, id);
+	}
+
+	@Override
 	public List<Employee> findAll() {
 		TypedQuery<Employee> query = this.entityManager.createQuery("FROM Employee", Employee.class);
 
 		List<Employee> employees = query.getResultList();
 
 		return employees;
+	}
+
+	@Override
+	public Employee save(Employee employee) {
+		return this.entityManager.merge(employee);
+	}
+
+	@Override
+	public void deleteById(int id) {
+		Employee employee = this.findById(id);
+
+		this.entityManager.remove(employee);
 	}
 }
