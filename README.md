@@ -45,6 +45,25 @@ Cada carpeta corresponde a un módulo o sección del curso, abordando diferentes
     - [01-create-user.sql](./03-hibernate-jpa-crud/00-starter-sql-scripts/01-create-user.sql): Script para crear usuario de base de datos.
     - [02-student-tracker.sql](./03-hibernate-jpa-crud/00-starter-sql-scripts/02-student-tracker.sql): Script para crear y poblar el esquema `student_tracker`.
   - [01-curddemo-student](./03-hibernate-jpa-crud/01-curddemo-student/): Ejemplo práctico de aplicación CRUD de estudiantes.
+- [04-rest-crud-apis](./04-rest-crud-apis/): Desarrollo de APIs RESTful con Spring Boot y Spring MVC.
+  - [00-material-teorico](./04-rest-crud-apis/00-material-teorico/): Material teórico sobre conceptos de APIs REST, JSON y arquitectura.
+    - [01-general-concepts.md](./04-rest-crud-apis/00-material-teorico/01-general-concepts.md): Conceptos generales de API, REST y servicios web.
+    - [01-general-concepts-bis.md](./04-rest-crud-apis/00-material-teorico/01-general-concepts-bis.md): Separación de capas y responsabilidades de clases en Spring Boot.
+    - [02-JSON.md](./04-rest-crud-apis/00-material-teorico/02-JSON.md): Introducción y formato JSON.
+    - [03-rest-http-basics.md](./04-rest-crud-apis/00-material-teorico/03-rest-http-basics.md): Fundamentos de REST sobre HTTP y métodos CRUD.
+    - [04-json-jackson-data-binding.md](./04-rest-crud-apis/00-material-teorico/04-json-jackson-data-binding.md): Enlace de datos JSON con Jackson (Data Binding).
+    - [05-path-variables.md](./04-rest-crud-apis/00-material-teorico/05-path-variables.md): Uso de Path Variables en endpoints REST.
+    - [06-rest-exception-handling.md](./04-rest-crud-apis/00-material-teorico/06-rest-exception-handling.md): Manejo de excepciones en controladores REST.
+    - [07-rest-global-exception-handling.md](./04-rest-crud-apis/00-material-teorico/07-rest-global-exception-handling.md): Manejo global de excepciones con @RestControllerAdvice.
+    - [08-best-practices-for-springboot-architecture.md](./04-rest-crud-apis/00-material-teorico/08-best-practices-for-springboot-architecture.md): Buenas prácticas para la arquitectura en capas con Spring Boot.
+    - [09-escalando-a-proyectos-reales.md](./04-rest-crud-apis/00-material-teorico/09-escalando-a-proyectos-reales.md): Implementación del patrón DTO en una arquitectura multicapa.
+  - [01-spring-boot-rest-crud](./04-rest-crud-apis/01-spring-boot-rest-crud/): API REST básica con Spring Boot y manejo de excepciones con POJOs en memoria.
+  - [02-spring-boot-employee-sql-script](./04-rest-crud-apis/02-spring-boot-employee-sql-script/): Scripts SQL para la base de datos `employee_directory`.
+    - [employee-directory.sql](./04-rest-crud-apis/02-spring-boot-employee-sql-script/employee-directory.sql): Script de creación y población de la tabla `employee`.
+  - [02-spring-boot-rest-crud-employee](./04-rest-crud-apis/02-spring-boot-rest-crud-employee/): API REST CRUD de empleados utilizando JPA EntityManager y DAO manual.
+  - [03-spring-boot-rest-crud-employee-with-spring-data-jpa](./04-rest-crud-apis/03-spring-boot-rest-crud-employee-with-spring-data-jpa/): API REST CRUD de empleados refactorizada con Spring Data JPA.
+  - [04-spring-boot-rest-crud-employee-with-spring-data-rest](./04-rest-crud-apis/04-spring-boot-rest-crud-employee-with-spring-data-rest/): Exposición automática de endpoints REST utilizando Spring Data REST.
+  - [05-openapi-swagger-starter-projects-spring-data-jpa](./04-rest-crud-apis/05-openapi-swagger-starter-projects-spring-data-jpa/): Documentación de la API REST utilizando OpenAPI 3 y Swagger UI (Springdoc).
 
 ## Requisitos
 
